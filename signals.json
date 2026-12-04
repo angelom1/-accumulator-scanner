@@ -2,1109 +2,1109 @@
   {
     "symbol": "NBIS",
     "signal": "INSUFFICIENT_HISTORY",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   {
     "symbol": "CRWV",
     "signal": "INSUFFICIENT_HISTORY",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   {
     "symbol": "IREN",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "16.955"
+    "date": "2026-12-04",
+    "close": "14.48"
   },
   {
     "symbol": "APLD",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "16.62"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "14.49"
   },
   {
     "symbol": "RIOT",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "20.8"
+    "date": "2026-12-04",
+    "close": "18.63"
   },
   {
     "symbol": "MARA",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "6.05"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "5.07"
   },
   {
     "symbol": "CLSK",
-    "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "5.775"
+    "signal": "BUY",
+    "date": "2026-12-04",
+    "close": "4.965"
   },
   {
     "symbol": "HUT",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "67.34"
+    "date": "2026-12-04",
+    "close": "59.08"
   },
   {
     "symbol": "CIFR",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "7.4"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "6.995"
   },
   {
     "symbol": "WULF",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "13.31"
+    "date": "2026-12-04",
+    "close": "11.05"
   },
   {
     "symbol": "CORZ",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "13.22"
+    "date": "2026-12-04",
+    "close": "11.71"
   },
   {
     "symbol": "BTDR",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "4.045"
+    "date": "2026-12-04",
+    "close": "3.23"
   },
   {
     "symbol": "SOUN",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "3.255"
+    "date": "2026-12-04",
+    "close": "2.98"
   },
   {
     "symbol": "LUNR",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "11.485"
+    "date": "2026-12-04",
+    "close": "10.455"
   },
   {
     "symbol": "GLXY",
     "signal": "INSUFFICIENT_HISTORY",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   {
     "symbol": "NVDA",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "151.38"
+    "date": "2026-12-04",
+    "close": "138.66"
   },
   {
     "symbol": "AMD",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "491.99"
+    "date": "2026-12-04",
+    "close": "450.675"
   },
   {
     "symbol": "AVGO",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "344.26"
+    "date": "2026-12-04",
+    "close": "317.05"
   },
   {
     "symbol": "ARM",
     "signal": "INSUFFICIENT_HISTORY",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   {
     "symbol": "MRVL",
-    "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "163.78"
+    "signal": "BUY",
+    "date": "2026-12-04",
+    "close": "151.85"
   },
   {
     "symbol": "ASTS",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "30.76"
+    "date": "2026-12-04",
+    "close": "27.95"
   },
   {
     "symbol": "ALAB",
     "signal": "INSUFFICIENT_HISTORY",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   {
     "symbol": "SMCI",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "26.39"
+    "date": "2026-12-04",
+    "close": "24.53"
   },
   {
     "symbol": "MU",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "771.505"
+    "date": "2026-12-04",
+    "close": "727.43"
   },
   {
     "symbol": "LRCX",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "213.66"
+    "date": "2026-12-04",
+    "close": "196.41"
   },
   {
     "symbol": "AMAT",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "349.615"
+    "date": "2026-12-04",
+    "close": "321.63"
   },
   {
     "symbol": "KLAC",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "156.32"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "145.69"
   },
   {
     "symbol": "ON",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "71.585"
+    "date": "2026-12-04",
+    "close": "66.36"
   },
   {
     "symbol": "TER",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "259.415"
+    "date": "2026-12-04",
+    "close": "235.58"
   },
   {
     "symbol": "ENTG",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "168.78"
+    "date": "2026-12-04",
+    "close": "159.49"
   },
   {
     "symbol": "NXPI",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "282.58"
+    "date": "2026-12-04",
+    "close": "268.6"
   },
   {
     "symbol": "ADI",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "362.96"
+    "date": "2026-12-04",
+    "close": "350.115"
   },
   {
     "symbol": "MCHP",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "66.3"
+    "date": "2026-12-04",
+    "close": "62.44"
   },
   {
     "symbol": "WOLF",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "22.69"
+    "date": "2026-12-04",
+    "close": "20.46"
   },
   {
     "symbol": "GFS",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "41.82"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "38.61"
   },
   {
     "symbol": "STX",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "593.64"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "542.66"
   },
   {
     "symbol": "WDC",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "337.78"
+    "date": "2026-12-04",
+    "close": "315.71"
   },
   {
     "symbol": "SWKS",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "80.655"
+    "date": "2026-12-04",
+    "close": "81.73"
   },
   {
     "symbol": "QRVO",
     "signal": "STALE_DATA",
     "date": "2026-10-02",
-    "reference_date": "2026-12-03",
+    "reference_date": "2026-12-04",
     "close": "114.25"
   },
   {
     "symbol": "PLTR",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "184.575"
+    "date": "2026-12-04",
+    "close": "177.95"
   },
   {
     "symbol": "SNOW",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "287.04"
+    "date": "2026-12-04",
+    "close": "293.17"
   },
   {
     "symbol": "DDOG",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "196.145"
+    "date": "2026-12-04",
+    "close": "186.575"
   },
   {
     "symbol": "NET",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "381.56"
+    "date": "2026-12-04",
+    "close": "384.73"
   },
   {
     "symbol": "CRWD",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "272.43"
+    "date": "2026-12-04",
+    "close": "267.36"
   },
   {
     "symbol": "PANW",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "468.62"
+    "date": "2026-12-04",
+    "close": "466.69"
   },
   {
     "symbol": "ZS",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "303.085"
+    "date": "2026-12-04",
+    "close": "297.03"
   },
   {
     "symbol": "MDB",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "265.58"
+    "date": "2026-12-04",
+    "close": "260.14"
   },
   {
     "symbol": "NOW",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "87.16"
+    "date": "2026-12-04",
+    "close": "84.465"
   },
   {
     "symbol": "TEAM",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "139.92"
+    "date": "2026-12-04",
+    "close": "136.38"
   },
   {
     "symbol": "S",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "27.39"
+    "date": "2026-12-04",
+    "close": "31.9"
   },
   {
     "symbol": "GTLB",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "53.53"
+    "date": "2026-12-04",
+    "close": "53.56"
   },
   {
     "symbol": "CFLT",
     "signal": "STALE_DATA",
     "date": "2026-03-16",
-    "reference_date": "2026-12-03",
+    "reference_date": "2026-12-04",
     "close": "30.995"
   },
   {
     "symbol": "ESTC",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "81.06"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "80.07"
   },
   {
     "symbol": "AI",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "8.02"
+    "date": "2026-12-04",
+    "close": "6.73"
   },
   {
     "symbol": "BBAI",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "2.13"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "1.89"
   },
   {
     "symbol": "MSFT",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "468.38"
+    "date": "2026-12-04",
+    "close": "450.2"
   },
   {
     "symbol": "GOOGL",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "291.1"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "285.415"
   },
   {
     "symbol": "GOOG",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "287.64"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "281.67"
   },
   {
     "symbol": "AMZN",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "259.45"
+    "date": "2026-12-04",
+    "close": "254.41"
   },
   {
     "symbol": "META",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "633.85"
+    "date": "2026-12-04",
+    "close": "625.79"
   },
   {
     "symbol": "ORCL",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "109.15"
+    "date": "2026-12-04",
+    "close": "97.48"
   },
   {
     "symbol": "IBM",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "273.22"
+    "date": "2026-12-04",
+    "close": "270.625"
   },
   {
     "symbol": "CRM",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "177.215"
+    "date": "2026-12-04",
+    "close": "180"
   },
   {
     "symbol": "ADBE",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "217.91"
+    "date": "2026-12-04",
+    "close": "218.585"
   },
   {
     "symbol": "TSLA",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "427.17"
+    "date": "2026-12-04",
+    "close": "410.61"
   },
   {
     "symbol": "VST",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "135.45"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "129.06"
   },
   {
     "symbol": "CEG",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "265.81"
+    "date": "2026-12-04",
+    "close": "248"
   },
   {
     "symbol": "NRG",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "104.985"
+    "date": "2026-12-04",
+    "close": "99.63"
   },
   {
     "symbol": "TLN",
     "signal": "INSUFFICIENT_HISTORY",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   {
     "symbol": "GEV",
     "signal": "INSUFFICIENT_HISTORY",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   {
     "symbol": "ETN",
-    "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "361.51"
+    "signal": "BUY",
+    "date": "2026-12-04",
+    "close": "342.73"
   },
   {
     "symbol": "EMR",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "171.7"
+    "date": "2026-12-04",
+    "close": "167"
   },
   {
     "symbol": "VRT",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "210.35"
+    "date": "2026-12-04",
+    "close": "191.495"
   },
   {
     "symbol": "NVT",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "120.19"
+    "date": "2026-12-04",
+    "close": "112.09"
   },
   {
     "symbol": "PWR",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "696.43"
+    "date": "2026-12-04",
+    "close": "654.85"
   },
   {
     "symbol": "IONQ",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "33.995"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "30.97"
   },
   {
     "symbol": "RGTI",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "12.05"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "10.67"
   },
   {
     "symbol": "QBTS",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "10.74"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "9.5"
   },
   {
     "symbol": "QUBT",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "6.1"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "5.62"
   },
   {
     "symbol": "COIN",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "100.145"
+    "date": "2026-12-04",
+    "close": "91.32"
   },
   {
     "symbol": "MSTR",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "73.74"
+    "date": "2026-12-04",
+    "close": "64.365"
   },
   {
     "symbol": "SOFI",
-    "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "13.645"
+    "signal": "BUY",
+    "date": "2026-12-04",
+    "close": "12.92"
   },
   {
     "symbol": "HOOD",
-    "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "74.015"
+    "signal": "BUY",
+    "date": "2026-12-04",
+    "close": "69.07"
   },
   {
     "symbol": "AFRM",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "64.81"
+    "date": "2026-12-04",
+    "close": "62.91"
   },
   {
     "symbol": "UPST",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "16.84"
+    "date": "2026-12-04",
+    "close": "17.015"
   },
   {
     "symbol": "PYPL",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "58.2"
+    "date": "2026-12-04",
+    "close": "57.5"
   },
   {
     "symbol": "SQ",
     "signal": "STALE_DATA",
     "date": "2025-01-17",
-    "reference_date": "2026-12-03",
+    "reference_date": "2026-12-04",
     "close": "86.95"
   },
   {
     "symbol": "RIVN",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "12.235"
+    "date": "2026-12-04",
+    "close": "12.3"
   },
   {
     "symbol": "LCID",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "2.785"
+    "date": "2026-12-04",
+    "close": "2.765"
   },
   {
     "symbol": "NIO",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "2.505"
+    "date": "2026-12-04",
+    "close": "2.395"
   },
   {
     "symbol": "XPEV",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "8.255"
+    "date": "2026-12-04",
+    "close": "8.09"
   },
   {
     "symbol": "LI",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "11.67"
+    "date": "2026-12-04",
+    "close": "11.43"
   },
   {
     "symbol": "ACHR",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "3.56"
+    "date": "2026-12-04",
+    "close": "3.385"
   },
   {
     "symbol": "JOBY",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "3.935"
+    "date": "2026-12-04",
+    "close": "3.73"
   },
   {
     "symbol": "RKLB",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "60.775"
+    "date": "2026-12-04",
+    "close": "55.95"
   },
   {
     "symbol": "INTC",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "63.73"
+    "date": "2026-12-04",
+    "close": "58.45"
   },
   {
     "symbol": "QCOM",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "168.615"
+    "date": "2026-12-04",
+    "close": "162.01"
   },
   {
     "symbol": "TXN",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "295.565"
+    "date": "2026-12-04",
+    "close": "282.22"
   },
   {
     "symbol": "CSCO",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "111.235"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "109.48"
   },
   {
     "symbol": "HPE",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "48.56"
+    "date": "2026-12-04",
+    "close": "46.23"
   },
   {
     "symbol": "DELL",
-    "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "385.87"
+    "signal": "BUY",
+    "date": "2026-12-04",
+    "close": "354.98"
   },
   {
     "symbol": "JBL",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "262.28"
+    "date": "2026-12-04",
+    "close": "245.68"
   },
   {
     "symbol": "MRNA",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "236.855"
+    "date": "2026-12-04",
+    "close": "253.3"
   },
   {
     "symbol": "SRPT",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "15.13"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "15.23"
   },
   {
     "symbol": "EXAS",
     "signal": "STALE_DATA",
     "date": "2026-03-20",
-    "reference_date": "2026-12-03",
+    "reference_date": "2026-12-04",
     "close": "104.94"
   },
   {
     "symbol": "ALGN",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "153.66"
+    "date": "2026-12-04",
+    "close": "154.84"
   },
   {
     "symbol": "DXCM",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "73.11"
+    "date": "2026-12-04",
+    "close": "72.515"
   },
   {
     "symbol": "VRTX",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "527"
+    "date": "2026-12-04",
+    "close": "547.24"
   },
   {
     "symbol": "REGN",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "988.81"
+    "date": "2026-12-04",
+    "close": "1019.45"
   },
   {
     "symbol": "ILMN",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "219.57"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "210.52"
   },
   {
     "symbol": "BIIB",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "300.18"
+    "date": "2026-12-04",
+    "close": "301.315"
   },
   {
     "symbol": "CVRX",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "0.6945"
+    "date": "2026-12-04",
+    "close": "0.6567"
   },
   {
     "symbol": "KPTI",
     "signal": "STALE_DATA",
     "date": "2026-11-10",
-    "reference_date": "2026-12-03",
+    "reference_date": "2026-12-04",
     "close": "0.0184"
   },
   {
     "symbol": "BIOA",
     "signal": "INSUFFICIENT_HISTORY",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   {
     "symbol": "MPLT",
     "signal": "INSUFFICIENT_HISTORY",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   {
     "symbol": "SKYQ",
     "signal": "INSUFFICIENT_HISTORY",
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
   {
     "symbol": "JPM",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "321.79"
+    "date": "2026-12-04",
+    "close": "317.7"
   },
   {
     "symbol": "GS",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "847.8"
+    "date": "2026-12-04",
+    "close": "819.92"
   },
   {
     "symbol": "MS",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "174.62"
+    "date": "2026-12-04",
+    "close": "169.81"
   },
   {
     "symbol": "BAC",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "47.695"
+    "date": "2026-12-04",
+    "close": "46.75"
   },
   {
     "symbol": "WFC",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "80.97"
+    "date": "2026-12-04",
+    "close": "80.57"
   },
   {
     "symbol": "SCHW",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "91.25"
+    "date": "2026-12-04",
+    "close": "89.86"
   },
   {
     "symbol": "C",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "118.63"
+    "date": "2026-12-04",
+    "close": "116.56"
   },
   {
     "symbol": "AXP",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "314.115"
+    "date": "2026-12-04",
+    "close": "308.98"
   },
   {
     "symbol": "BLK",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "1156.22"
+    "date": "2026-12-04",
+    "close": "1144.35"
   },
   {
     "symbol": "COF",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "178.95"
+    "date": "2026-12-04",
+    "close": "177.1"
   },
   {
     "symbol": "COST",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "1096.16"
+    "date": "2026-12-04",
+    "close": "1105.4"
   },
   {
     "symbol": "WMT",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "125.97"
+    "date": "2026-12-04",
+    "close": "126.75"
   },
   {
     "symbol": "NKE",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "35.615"
+    "date": "2026-12-04",
+    "close": "34.76"
   },
   {
     "symbol": "LULU",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "103.44"
+    "date": "2026-12-04",
+    "close": "102.61"
   },
   {
     "symbol": "CMG",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "38.26"
+    "date": "2026-12-04",
+    "close": "38.65"
   },
   {
     "symbol": "SBUX",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "110.265"
+    "date": "2026-12-04",
+    "close": "109.4"
   },
   {
     "symbol": "ABNB",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "181.35"
+    "date": "2026-12-04",
+    "close": "180.5"
   },
   {
     "symbol": "UBER",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "64.25"
+    "date": "2026-12-04",
+    "close": "64.57"
   },
   {
     "symbol": "DASH",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "174.43"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "171.45"
   },
   {
     "symbol": "DKNG",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "17.235"
+    "date": "2026-12-04",
+    "close": "17.66"
   },
   {
     "symbol": "CVNA",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "71.57"
+    "date": "2026-12-04",
+    "close": "73.155"
   },
   {
     "symbol": "ETSY",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "81.43"
+    "date": "2026-12-04",
+    "close": "80.785"
   },
   {
     "symbol": "YETI",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "36.46"
+    "date": "2026-12-04",
+    "close": "37.02"
   },
   {
     "symbol": "CAT",
-    "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "601.6"
+    "signal": "BUY",
+    "date": "2026-12-04",
+    "close": "586.53"
   },
   {
     "symbol": "DE",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "669.98"
+    "date": "2026-12-04",
+    "close": "669.79"
   },
   {
     "symbol": "BA",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "172.07"
+    "date": "2026-12-04",
+    "close": "169.46"
   },
   {
     "symbol": "LMT",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "619.46"
+    "date": "2026-12-04",
+    "close": "626.83"
   },
   {
     "symbol": "RTX",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "204.98"
+    "date": "2026-12-04",
+    "close": "206.11"
   },
   {
     "symbol": "GE",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "339.17"
+    "date": "2026-12-04",
+    "close": "336.64"
   },
   {
     "symbol": "HON",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "236.405"
+    "date": "2026-12-04",
+    "close": "232.73"
   },
   {
     "symbol": "GD",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "373.7"
+    "date": "2026-12-04",
+    "close": "377.05"
   },
   {
     "symbol": "NOC",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "580.84"
+    "date": "2026-12-04",
+    "close": "586.61"
   },
   {
     "symbol": "XOM",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "162.13"
+    "date": "2026-12-04",
+    "close": "162.31"
   },
   {
     "symbol": "CVX",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "213.555"
+    "date": "2026-12-04",
+    "close": "212.3"
   },
   {
     "symbol": "OXY",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "55.305"
+    "date": "2026-12-04",
+    "close": "54.57"
   },
   {
     "symbol": "SLB",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "48.82"
+    "date": "2026-12-04",
+    "close": "48.435"
   },
   {
     "symbol": "DVN",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "44.12"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "43.595"
   },
   {
     "symbol": "FANG",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "184.81"
+    "date": "2026-12-04",
+    "close": "182.33"
   },
   {
     "symbol": "MPC",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "378.22"
+    "date": "2026-12-04",
+    "close": "376.08"
   },
   {
     "symbol": "VLO",
-    "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "357.51"
+    "signal": "BUY",
+    "date": "2026-12-04",
+    "close": "356.54"
   },
   {
     "symbol": "FCX",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "54.3"
+    "date": "2026-12-04",
+    "close": "54.08"
   },
   {
     "symbol": "NEM",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "111.65"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "114.41"
   },
   {
     "symbol": "MP",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "41.5"
+    "date": "2026-12-04",
+    "close": "39.68"
   },
   {
     "symbol": "AA",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "37.26"
+    "date": "2026-12-04",
+    "close": "37.18"
   },
   {
     "symbol": "X",
     "signal": "STALE_DATA",
     "date": "2025-06-17",
-    "reference_date": "2026-12-03",
+    "reference_date": "2026-12-04",
     "close": "54.85"
   },
   {
     "symbol": "CLF",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "11.775"
+    "date": "2026-12-04",
+    "close": "11.88"
   },
   {
     "symbol": "DAL",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "84.16"
+    "date": "2026-12-04",
+    "close": "83.355"
   },
   {
     "symbol": "UAL",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "109.64"
+    "date": "2026-12-04",
+    "close": "106.94"
   },
   {
     "symbol": "CCL",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "29.375"
+    "date": "2026-12-04",
+    "close": "29"
   },
   {
     "symbol": "RCL",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "336.25"
+    "date": "2026-12-04",
+    "close": "329.635"
   },
   {
     "symbol": "EXPE",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "251.25"
+    "date": "2026-12-04",
+    "close": "258.24"
   },
   {
     "symbol": "WBD",
     "signal": "STALE_DATA",
     "date": "2026-10-05",
-    "reference_date": "2026-12-03",
+    "reference_date": "2026-12-04",
     "close": "30.97"
   },
   {
     "symbol": "PARA",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "2.78"
+    "date": "2026-12-04",
+    "close": "2.95"
   },
   {
     "symbol": "SPOT",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "625.8"
+    "date": "2026-12-04",
+    "close": "630.36"
   },
   {
     "symbol": "ROKU",
     "signal": "STALE_DATA",
     "date": "2026-11-06",
-    "reference_date": "2026-12-03",
+    "reference_date": "2026-12-04",
     "close": "160.56"
   },
   {
     "symbol": "LYV",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "190.01"
+    "date": "2026-12-04",
+    "close": "191.58"
   },
   {
     "symbol": "SPY",
-    "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "739.42"
+    "signal": "BUY",
+    "date": "2026-12-04",
+    "close": "728.16"
   },
   {
     "symbol": "QQQ",
-    "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "674.06"
+    "signal": "BUY",
+    "date": "2026-12-04",
+    "close": "654.57"
   },
   {
     "symbol": "IWM",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "276.52"
+    "date": "2026-12-04",
+    "close": "275.88"
   },
   {
     "symbol": "SMH",
-    "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "472.29"
+    "signal": "BUY",
+    "date": "2026-12-04",
+    "close": "440.72"
   },
   {
     "symbol": "XLK",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "167.84"
+    "date": "2026-12-04",
+    "close": "160.8"
   },
   {
     "symbol": "XLE",
-    "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "63.165"
+    "signal": "NONE",
+    "date": "2026-12-04",
+    "close": "62.9"
   },
   {
     "symbol": "XLF",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "56.525"
+    "date": "2026-12-04",
+    "close": "56.44"
   },
   {
     "symbol": "TLT",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "79.68"
+    "date": "2026-12-04",
+    "close": "80.505"
   },
   {
     "symbol": "GLD",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "343.03"
+    "date": "2026-12-04",
+    "close": "346.925"
   },
   {
     "symbol": "UVXY",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "17.98"
+    "date": "2026-12-04",
+    "close": "19.82"
   },
   {
     "symbol": "TQQQ",
     "signal": "BUY",
-    "date": "2026-12-03",
-    "close": "54.09"
+    "date": "2026-12-04",
+    "close": "49.47"
   },
   {
     "symbol": "SQQQ",
     "signal": "NONE",
-    "date": "2026-12-03",
-    "close": "41.07"
+    "date": "2026-12-04",
+    "close": "44.72"
   },
   {
     "symbol": "SOXL",
     "signal": "STRONG_BUY",
-    "date": "2026-12-03",
-    "close": "48.36"
+    "date": "2026-12-04",
+    "close": "38.195"
   }
 ]
